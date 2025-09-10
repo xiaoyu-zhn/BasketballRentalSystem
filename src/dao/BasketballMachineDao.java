@@ -143,7 +143,7 @@ public class BasketballMachineDao extends BaseDao<BasketballMachine> {
                 machine.setAvailable(rs.getBoolean("is_available"));
                 machine.setPricePerHour(rs.getDouble("price_per_hour"));
 
-                // 修复：正确处理日期字段
+                // 修复：正确处理日期字段123
                 String dateStr = rs.getString("last_maintenance_date");
                 if (dateStr != null && !dateStr.isEmpty()) {
                     machine.setLastMaintenanceDate(java.sql.Date.valueOf(dateStr));
@@ -155,3 +155,4 @@ public class BasketballMachineDao extends BaseDao<BasketballMachine> {
         return machines;
     }
 }
+
