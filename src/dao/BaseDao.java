@@ -55,4 +55,5 @@ public abstract class BaseDao<T> {
     protected Date timestampToUtilDate(Timestamp timestamp) {
         return timestamp != null ? new Date(timestamp.getTime()) : null;
     }
+
 }
